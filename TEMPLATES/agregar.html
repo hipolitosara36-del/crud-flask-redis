@@ -1,0 +1,44 @@
+<form method="POST" action="/agregar">
+  <h2>Agregar nuevo registro</h2>
+
+  <label for="objeto">Tipo de objeto:</label>
+  <input type="text" id="objeto" name="objeto" value="libro" required>
+
+  <label for="id_objeto">ID del libro (ej: 1, LIB001, ISBN):</label>
+  <input type="text" id="id_objeto" name="id_objeto" required>
+
+  <div id="campos">
+    <div class="campo">
+      <label>Titulo:</label>
+      <input type="text" name="campo_nombre[]" value="Titulo" readonly>
+      <input type="text" name="valor_nombre[]" required>
+    </div>
+    <div class="campo">
+      <label>Autor:</label>
+      <input type="text" name="campo_nombre[]" value="Autor" readonly>
+      <input type="text" name="valor_nombre[]" required>
+    </div>
+    <div class="campo">
+      <label>Editorial:</label>
+      <input type="text" name="campo_nombre[]" value="Editorial" readonly>
+      <input type="text" name="valor_nombre[]" required>
+    </div>
+    <div class="campo">
+      <label>Año:</label>
+      <input type="text" name="campo_nombre[]" value="Año" readonly>
+      <input type="number" name="valor_nombre[]" required>
+    </div>
+    <div class="campo">
+      <label>Genero:</label>
+      <input type="text" name="campo_nombre[]" value="Genero" readonly>
+      <input type="text" name="valor_nombre[]" required>
+    </div>
+    <div class="campo">
+      <label>Paginas:</label>
+      <input type="text" name="campo_nombre[]" value="Paginas" readonly>
+      <input type="number" name="valor_nombre[]" required>
+    </div>
+  </div>
+
+  <button type="submit">Guardar registro</button>
+</form>
